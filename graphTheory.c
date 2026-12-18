@@ -4,6 +4,8 @@
 
 #define MAX_NODES 100
 
+/*NAME: Md. Siyam Miajee
+STUDENT_ID "2026-2-60-081"*/
 
 static int (*pickPairs(int N, int E, int directed))[2]
 {
@@ -33,6 +35,8 @@ static int (*pickPairs(int N, int E, int directed))[2]
     }
     return all;
 }
+/*NAME: Md. Siyam Miajee
+STUDENT_ID "2026-2-60-081"*/
 
 int **createGraph(int N, int E)
 {
@@ -70,6 +74,8 @@ int **createGraph(int N, int E)
     free(pairs);
     return edges;
 }
+/*NAME: Md. Siyam Miajee
+STUDENT_ID "2026-2-60-081"*/
 
 int **createAdjacencyMatrix(int N, int E, int Directed)
 {
@@ -108,6 +114,8 @@ int **createAdjacencyMatrix(int N, int E, int Directed)
     free(pairs);
     return m;
 }
+/*NAME: Md. Siyam Miajee
+STUDENT_ID "2026-2-60-081"*/
 
 void printDegree(int N, int **adjMatrix, int Directed)
 {
