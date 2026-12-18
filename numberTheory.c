@@ -1,7 +1,10 @@
 #include "numberTheory.h"
 
-#define GCD_MAX 1000000000000000000LL 
-#define PRIME_MAX 1000000000000LL     
+#define GCD_MAX 1000000000000000000LL
+#define PRIME_MAX 1000000000000LL
+
+/*NAME: Md. Siyam Miajee
+STUDENT_ID "2026-2-60-081"*/
 
 long long GCD(long long a, long long b)
 {
@@ -15,6 +18,8 @@ long long GCD(long long a, long long b)
     }
     return a;
 }
+/*NAME: Md. Siyam Miajee
+STUDENT_ID "2026-2-60-081"*/
 
 bool isPrime(long long n)
 
@@ -32,6 +37,8 @@ bool isPrime(long long n)
     }
     return true;
 }
+/*NAME: Md. Siyam Miajee
+STUDENT_ID "2026-2-60-081"*/
 
 long long nPr(int n, int r)
 {
@@ -44,6 +51,8 @@ long long nPr(int n, int r)
         result *= (long long)(n - i);
     return result;
 }
+/*NAME: Md. Siyam Miajee
+STUDENT_ID "2026-2-60-081"*/
 
 long long nCr(int n, int r)
 {
