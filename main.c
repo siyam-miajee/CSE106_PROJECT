@@ -36,9 +36,9 @@ static void checkBool(const char *label, bool expected, bool got)
            expected ? "true" : "false", got ? "true" : "false",
            expected == got ? "PASS" : "FAIL");
 }
-
 static void testNumberTheory(void)
 {
+    printf("\nNAME: Md. Siyam Miajee\nSTUDENT_ID 2026-2-60-081\n");
     printf("\n=== GCD ===\n");
     checkLL("GCD(48, 18)", 6, GCD(48, 18));
     checkLL("GCD(0, 25)", 25, GCD(0, 25));
@@ -49,6 +49,7 @@ static void testNumberTheory(void)
     checkLL("GCD(999999999999999989,977)", 1,
             GCD(999999999999999989LL, 999999999999999977LL));
 
+    printf("\nNAME: Md. Siyam Miajee\nSTUDENT_ID 2026-2-60-081\n");
     printf("\n=== isPrime ===\n");
     checkBool("isPrime(0)", false, isPrime(0));
     checkBool("isPrime(1)", false, isPrime(1));
@@ -57,6 +58,7 @@ static void testNumberTheory(void)
     checkBool("isPrime(999999999989)", true, isPrime(999999999989LL));
     checkBool("isPrime(-7)", false, isPrime(-7));
 
+    printf("\nNAME: Md. Siyam Miajee\nSTUDENT_ID 2026-2-60-081\n");
     printf("\n=== nPr ===\n");
     checkLL("nPr(5, 0)", 1, nPr(5, 0));
     checkLL("nPr(5, 2)", 20, nPr(5, 2));
@@ -65,6 +67,7 @@ static void testNumberTheory(void)
     checkLL("nPr(-1, 2) invalid", -1, nPr(-1, 2));
     checkLL("nPr(21, 2) n > 20", -1, nPr(21, 2));
 
+    printf("\nNAME: Md. Siyam Miajee\nSTUDENT_ID 2026-2-60-081\n");
     printf("\n=== nCr ===\n");
     checkLL("nCr(10, 0)", 1, nCr(10, 0));
     checkLL("nCr(10, 10)", 1, nCr(10, 10));
@@ -74,9 +77,9 @@ static void testNumberTheory(void)
     checkLL("nCr(61, 2) n > 60", -1, nCr(61, 2));
     checkLL("nCr(5, -1) invalid", -1, nCr(5, -1));
 }
-
 static void testGraphTheory(void)
 {
+    printf("\nNAME: Md. Siyam Miajee\nSTUDENT_ID 2026-2-60-081\n");
     printf("\n=== Test 1: createGraph(N=5, E=4) ===\n");
     int **edges = createGraph(5, 4);
     if (edges == NULL) {
@@ -88,6 +91,7 @@ static void testGraphTheory(void)
     }
 
     for (int run = 1; run <= 2; run++) {
+        printf("\nSTUDENT_ID 2026-2-60-081\n");
         printf("\n=== Test 2 (run %d): undirected N=5, E=6 ===\n", run);
         int **g = createAdjacencyMatrix(5, 6, 0);
         if (g == NULL) {
@@ -106,6 +110,7 @@ static void testGraphTheory(void)
     }
 
     for (int run = 1; run <= 2; run++) {
+        printf("\nSTUDENT_ID 2026-2-60-081\n");
         printf("\n=== Test 3 (run %d): directed N=5, E=6 ===\n", run);
         int **g = createAdjacencyMatrix(5, 6, 1);
         if (g == NULL) {
@@ -125,6 +130,7 @@ static void testGraphTheory(void)
         freeMatrix(g, 5);
     }
 
+    printf("\nSTUDENT_ID 2026-2-60-081\n");
     printf("\n=== Test 4: invalid call, undirected N=5, E=11 (max is 10) ===\n");
     int **bad = createAdjacencyMatrix(5, 11, 0);
     printf("createAdjacencyMatrix returned %s\n", bad == NULL ? "NULL (handled)" : "a matrix (WRONG)");
@@ -133,7 +139,6 @@ static void testGraphTheory(void)
     int **bad2 = createGraph(5, 11);
     printf("createGraph(5, 11) returned %s\n", bad2 == NULL ? "NULL (handled)" : "an array (WRONG)");
 }
-
 int main(void)
 {
     printf("Student ID: %s\n", STUDENT_ID);
